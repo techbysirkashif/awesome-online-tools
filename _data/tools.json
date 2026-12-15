@@ -1086,5 +1086,13 @@
     "name": "SqFeet Calculator Pro",
     "pricing": "Free",
     "url": "https://sqfeetcalculatorpro.com/"
+  },
+  {
+    "category": "PDF Tools",
+    "description": "Convert JPG, PNG and WebP images into a single PDF document in your browser, with page size, orientation and margin options.",
+    "featured": false,
+    "name": "Image to PDF Converter",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/image-to-pdf-converter/"
   }
 ]
