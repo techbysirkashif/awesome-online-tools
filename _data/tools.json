@@ -1086,5 +1086,13 @@
     "name": "SqFeet Calculator Pro",
     "pricing": "Free",
     "url": "https://sqfeetcalculatorpro.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Remove image backgrounds with AI in your browser and download the result as a transparent PNG, free with no signup.",
+    "featured": false,
+    "name": "Background Remover",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/background-remover/"
   }
 ]
