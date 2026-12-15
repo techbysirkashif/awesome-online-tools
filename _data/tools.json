@@ -1086,5 +1086,13 @@
     "name": "SqFeet Calculator Pro",
     "pricing": "Free",
     "url": "https://sqfeetcalculatorpro.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Download images from a direct image URL in your browser by pasting the link, with preview and file details before saving.",
+    "featured": false,
+    "name": "Image Downloader",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/image-downloader/"
   }
 ]
