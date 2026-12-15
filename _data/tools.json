@@ -1086,5 +1086,13 @@
     "name": "SqFeet Calculator Pro",
     "pricing": "Free",
     "url": "https://sqfeetcalculatorpro.com/"
+  },
+  {
+    "category": "Calculator Tools",
+    "description": "Calculate your exact age in years, months and days from a date of birth, with next birthday countdown and life statistics.",
+    "featured": false,
+    "name": "Age Calculator",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/age-calculator/"
   }
 ]
