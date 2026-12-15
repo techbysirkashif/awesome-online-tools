@@ -1086,5 +1086,13 @@
     "name": "SqFeet Calculator Pro",
     "pricing": "Free",
     "url": "https://sqfeetcalculatorpro.com/"
+  },
+  {
+    "category": "Image Tools",
+    "description": "Remove watermarks and unwanted marks from images in your browser by painting over the area, with zoom, undo and free PNG download.",
+    "featured": false,
+    "name": "Watermark Remover",
+    "pricing": "Free",
+    "url": "https://techbysirkashif.com/watermark-remover/"
   }
 ]
